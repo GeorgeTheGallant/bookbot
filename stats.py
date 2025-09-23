@@ -1,7 +1,7 @@
-def count_words(book_contents):
-    return len(book_contents.split())
+def get_word_count(text):
+    return len(text.split())
 
-def count_characters_dict(book_text):
+def get_characters_dict(book_text):
     char_count = {}
     lowered = book_text.lower()
     for char in lowered:

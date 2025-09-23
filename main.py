@@ -1,4 +1,4 @@
-from stats import count_words, count_characters_dict, sort_characters_list
+from stats import get_word_count, get_characters_dict, sort_characters_list
 import sys
 
 def get_book_text(path_to_book):
@@ -24,9 +24,9 @@ def main():
         
     book_path = sys.argv[1]
     book_text = get_book_text(book_path)
-    num_words = count_words(book_text)
-    char_count_dict = count_characters_dict(book_text)
-    sorted_list_of_dict = sort_characters_list(char_count_dict)
+    num_words = get_word_count(book_text)
+    char_dict = get_characters_dict(book_text)
+    sorted_list_of_dict = sort_characters_list(char_dict)
     print_report(book_path, num_words, sorted_list_of_dict)
 
 
